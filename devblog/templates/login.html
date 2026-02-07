@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+{% block content %}
+<h2>Login</h2>
+<hr>
+
+<form method="post">
+    <input name="username" placeholder="Username" style="width:100%; padding:10px; margin-bottom:10px;">
+    <input name="password" type="password" placeholder="Password" style="width:100%; padding:10px; margin-bottom:10px;">
+
+    <button type="submit" style="padding:10px 20px; background:#007bff; color:white; border:none;">
+        Login
+    </button>
+</form>
+{% endblock %}

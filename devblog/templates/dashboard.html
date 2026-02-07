@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+{% block content %}
+<h2>Kontrol Paneli</h2>
+
+<a href="/add_post" style="display:inline-block; margin-bottom:20px; padding:10px 15px; background:#ff8800; color:white; text-decoration:none;">
+    + Makale Yaz
+</a>
+
+<h3>Makaleler</h3>
+
+{% for post in posts %}
+    <div style="border:1px solid #ccc; padding:10px; margin-bottom:10px;">
+        <h4>{{ post.title }}</h4>
+        <p>{{ post.content }}</p>
+    </div>
+{% endfor %}
+{% endblock %}
